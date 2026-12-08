@@ -7,11 +7,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/jeffersongoncalves/screentest-rust/releases/download/0.1.0/screentest-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "4e61f8ab358d16b6812ae30aec1271a9dd1c48f98d5bb9d3d7a688fa2d3c5225"
     },
     "arm64": {
       "url": "https://github.com/jeffersongoncalves/screentest-rust/releases/download/0.1.0/screentest-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "524cd2d0b43e353c428825d81d458032e8f3adb5f8940cdf7e42faef0b28391c"
     }
   },
   "bin": "screentest.exe",
