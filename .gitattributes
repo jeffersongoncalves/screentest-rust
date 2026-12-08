@@ -1,0 +1,2 @@
+# The stubs are embedded with include_str! and written into PHP/JS files: keep LF everywhere.
+stubs/** text eol=lf
