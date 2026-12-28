@@ -1,17 +1,17 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Automated light/dark screenshots for Filament plugins: spins up a throwaway Laravel + Filament project, seeds it and captures every page with headless Chrome.",
   "homepage": "https://github.com/jeffersongoncalves/screentest-rust",
   "license": "MIT",
   "notes": "Installs as `screentest`. Run `composer global remove jeffersongoncalves/screentest-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/screentest-rust/releases/download/0.1.0/screentest-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": "4e61f8ab358d16b6812ae30aec1271a9dd1c48f98d5bb9d3d7a688fa2d3c5225"
+      "url": "https://github.com/jeffersongoncalves/screentest-rust/releases/download/0.1.1/screentest-rust-0.1.1-x86_64-pc-windows-msvc.zip",
+      "hash": "4c93066c58c657d2d2cdccf50a86b4c16442ee4106b4bc02c81e84b9bbed81a1"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/screentest-rust/releases/download/0.1.0/screentest-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": "524cd2d0b43e353c428825d81d458032e8f3adb5f8940cdf7e42faef0b28391c"
+      "url": "https://github.com/jeffersongoncalves/screentest-rust/releases/download/0.1.1/screentest-rust-0.1.1-aarch64-pc-windows-msvc.zip",
+      "hash": "7f9045fdd640c1a3884a9329faa141da640a43bd53da9261c88e545fbbb03e8b"
     }
   },
   "bin": "screentest.exe",
