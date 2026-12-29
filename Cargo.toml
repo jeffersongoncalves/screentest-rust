@@ -1,6 +1,6 @@
 [package]
-name = "screentest-rust"
-version = "0.1.1"
+name = "jeffersongoncalves-screentest-rust"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.85"
 description = "Automated light/dark screenshots for Filament plugins: spins up a throwaway Laravel + Filament project, seeds it and captures every page with headless Chrome."
